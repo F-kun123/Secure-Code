@@ -8,6 +8,7 @@
               alt="Logo Imigrasi"
               class="w-16 h-16"
           />
+          
         </div>
         <h1 class="text-2xl font-bold text-gray-800">Login Petugas Imigrasi</h1>
         <p class="text-gray-500 mt-2">
